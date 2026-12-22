@@ -1,26 +1,26 @@
 class Sshx < Formula
   desc "Agent-native remote host execution over SSH"
   homepage "https://github.com/talkincode/sshx"
-  version "0.26.0"
+  version "0.27.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/talkincode/sshx/releases/download/v0.26.0/sshx-darwin-arm64.tar.gz"
-      sha256 "5bd3dbca49626b9ddefb4f9f05e6c2216f91f61343782dedac524e7502bfb795"
+      url "https://github.com/talkincode/sshx/releases/download/v0.27.0/sshx-darwin-arm64.tar.gz"
+      sha256 "9123adf3d34f47135fbee0570130a64ad68a13b11888b964e3392283eb3d57c0"
     else
-      url "https://github.com/talkincode/sshx/releases/download/v0.26.0/sshx-darwin-amd64.tar.gz"
-      sha256 "2c5bac2010c7a9f722a7c807a3934c64c535c86c2ecabba7106191d5a5b99bc9"
+      url "https://github.com/talkincode/sshx/releases/download/v0.27.0/sshx-darwin-amd64.tar.gz"
+      sha256 "0ff03d92a17a3010c72cb6b6f934dee240127c209171fd3b2a4e944fad010b02"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/talkincode/sshx/releases/download/v0.26.0/sshx-linux-arm64.tar.gz"
-      sha256 "f1cc02a5d6e07849ae21d42267b568c4020dd5b9da03197a49fad23e070297e0"
+      url "https://github.com/talkincode/sshx/releases/download/v0.27.0/sshx-linux-arm64.tar.gz"
+      sha256 "de96ae5c3c4188cafaef3662e1641bf3f25b4f6a0008ee84075f36e35ed358cd"
     else
-      url "https://github.com/talkincode/sshx/releases/download/v0.26.0/sshx-linux-amd64.tar.gz"
-      sha256 "cab82583d4c9811197050637ad26ce860a0141b423d08afae89bc1bb8ef162d1"
+      url "https://github.com/talkincode/sshx/releases/download/v0.27.0/sshx-linux-amd64.tar.gz"
+      sha256 "6bc695640e96ebafe4710647adef346061397fcd988cba176121052a30ed5dee"
     end
   end
 
